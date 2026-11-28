@@ -1,17 +1,17 @@
 {
  "version": 2,
- "genere": "2026-11-28T04:06:37.390Z",
+ "genere": "2026-11-28T20:22:16.769Z",
  "saison": 22,
  "depot": "merciermathieu5/gestiongardiens",
  "matchs": {
   "source": "https://ushl.ca/ushl/menu_sim/USHL-pro/USHL22TeamScoring.html",
-  "asOf": "jeudi, nov 26 2026",
+  "asOf": "samedi, nov 28 2026",
   "lignes": 81
  },
  "alignements": {
   "source": "https://raw.githubusercontent.com/merciermathieu5/Sharks/main/data/rosters.json",
   "maj": "nov 26 2026",
-  "repris": false
+  "repris": true
  },
  "limites": {
   "statut": "calculees",
@@ -73,7 +73,7 @@
    "nom": "Boston",
    "abbr": "BOS",
    "fiche": "10-6-5",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Joel Blomqvist",
@@ -115,10 +115,10 @@
      "du": 85,
      "clubEcole": false,
      "recrue": true,
-     "v": 3,
+     "v": 4,
      "d": 2,
      "n": 2,
-     "mj": 7,
+     "mj": 8,
      "formule": 58,
      "limite": 58,
      "origine": "formule"
@@ -358,7 +358,7 @@
    "nom": "Colorado",
    "abbr": "COL",
    "fiche": "9-8-3",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Alex Lyon",
@@ -401,9 +401,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 9,
-     "d": 5,
+     "d": 6,
      "n": 3,
-     "mj": 17,
+     "mj": 18,
      "formule": 60,
      "limite": 60,
      "origine": "formule"
@@ -513,7 +513,7 @@
    "nom": "Détroit",
    "abbr": "DET",
    "fiche": "10-8-2",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Stuart Skinner",
@@ -555,10 +555,10 @@
      "du": 83,
      "clubEcole": false,
      "recrue": false,
-     "v": 5,
+     "v": 6,
      "d": 4,
-     "n": 0,
-     "mj": 9,
+     "n": 1,
+     "mj": 11,
      "formule": 55,
      "limite": 55,
      "origine": "formule"
@@ -627,7 +627,7 @@
    "nom": "Floride",
    "abbr": "FLO",
    "fiche": "10-10-1",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Filip Larsson",
@@ -669,10 +669,10 @@
      "du": 90,
      "clubEcole": false,
      "recrue": false,
-     "v": 7,
+     "v": 8,
      "d": 8,
      "n": 1,
-     "mj": 16,
+     "mj": 17,
      "formule": 60,
      "limite": 60,
      "origine": "formule"
@@ -855,7 +855,7 @@
    "nom": "Montréal",
    "abbr": "MTL",
    "fiche": "10-8-2",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Erik Portillo",
@@ -881,10 +881,10 @@
      "du": 91,
      "clubEcole": false,
      "recrue": false,
-     "v": 7,
-     "d": 7,
+     "v": 8,
+     "d": 8,
      "n": 2,
-     "mj": 16,
+     "mj": 18,
      "formule": 62,
      "limite": 62,
      "origine": "formule"
@@ -912,7 +912,7 @@
    "nom": "Nashville",
    "abbr": "NSH",
    "fiche": "8-10-2",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Ilya Samsonov",
@@ -923,9 +923,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 8,
-     "d": 8,
+     "d": 9,
      "n": 1,
-     "mj": 17,
+     "mj": 18,
      "formule": 65,
      "limite": 65,
      "origine": "formule"
@@ -1083,7 +1083,7 @@
    "nom": "Ottawa",
    "abbr": "OTT",
    "fiche": "3-16-2",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Carter Hart",
@@ -1094,9 +1094,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 3,
-     "d": 12,
+     "d": 13,
      "n": 2,
-     "mj": 17,
+     "mj": 18,
      "formule": 61,
      "limite": 61,
      "origine": "formule"
@@ -1352,7 +1352,7 @@
    "nom": "St. Louis",
    "abbr": "STL",
    "fiche": "9-8-3",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Elvis Merzlikins",
@@ -1394,10 +1394,10 @@
      "du": 91,
      "clubEcole": false,
      "recrue": false,
-     "v": 5,
+     "v": 6,
      "d": 5,
      "n": 1,
-     "mj": 11,
+     "mj": 12,
      "formule": 60,
      "limite": 60,
      "origine": "formule"
@@ -1409,7 +1409,7 @@
    "nom": "Tampa Bay",
    "abbr": "TB",
    "fiche": "13-5-3",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Oscar Dansk",
@@ -1421,8 +1421,8 @@
      "recrue": false,
      "v": 9,
      "d": 4,
-     "n": 0,
-     "mj": 13,
+     "n": 1,
+     "mj": 14,
      "formule": 60,
      "limite": 60,
      "origine": "formule"
@@ -1564,7 +1564,7 @@
    "nom": "Vancouver",
    "abbr": "VAN",
    "fiche": "5-14-1",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Jan Bednar",
@@ -1575,9 +1575,9 @@
      "clubEcole": false,
      "recrue": true,
      "v": 1,
-     "d": 3,
+     "d": 4,
      "n": 1,
-     "mj": 5,
+     "mj": 6,
      "formule": 56,
      "limite": 56,
      "origine": "formule"
@@ -1662,7 +1662,7 @@
    "nom": "Washington",
    "abbr": "WSH",
    "fiche": "10-6-4",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "John Gibson",
@@ -1688,10 +1688,10 @@
      "du": 94,
      "clubEcole": false,
      "recrue": false,
-     "v": 9,
-     "d": 5,
+     "v": 10,
+     "d": 6,
      "n": 2,
-     "mj": 16,
+     "mj": 18,
      "formule": 63,
      "limite": 63,
      "origine": "formule"
@@ -1774,5 +1774,7 @@
  ],
  "autres": [],
  "limitesNonAssociees": [],
- "avertissements": []
+ "avertissements": [
+  "Relevé des alignements inaccessible (HTTP 404) : gardiens par équipe repris du relevé précédent."
+ ]
 }
