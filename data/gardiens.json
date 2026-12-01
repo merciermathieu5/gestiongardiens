@@ -1,12 +1,12 @@
 {
  "version": 2,
- "genere": "2026-11-30T03:39:08.364Z",
+ "genere": "2026-12-01T02:43:58.153Z",
  "saison": 22,
  "depot": "merciermathieu5/gestiongardiens",
  "matchs": {
   "source": "https://ushl.ca/ushl/menu_sim/USHL-pro/USHL22TeamScoring.html",
-  "asOf": "samedi, nov 28 2026",
-  "lignes": 81
+  "asOf": "mardi, déc 1 2026",
+  "lignes": 83
  },
  "alignements": {
   "source": "https://raw.githubusercontent.com/merciermathieu5/Sharks/main/data/rosters.json",
@@ -32,7 +32,7 @@
    "nom": "Anaheim",
    "abbr": "ANA",
    "fiche": "8-10-2",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Michael McNiven",
@@ -42,10 +42,10 @@
      "du": 92,
      "clubEcole": false,
      "recrue": false,
-     "v": 8,
+     "v": 9,
      "d": 7,
      "n": 2,
-     "mj": 17,
+     "mj": 18,
      "formule": 63,
      "limite": 63,
      "origine": "formule"
@@ -187,7 +187,7 @@
    "nom": "Calgary",
    "abbr": "CGY",
    "fiche": "6-10-4",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Samuel Montembeault",
@@ -197,10 +197,10 @@
      "du": 90,
      "clubEcole": false,
      "recrue": false,
-     "v": 2,
+     "v": 3,
      "d": 6,
      "n": 1,
-     "mj": 9,
+     "mj": 10,
      "formule": 59,
      "limite": 59,
      "origine": "formule"
@@ -301,7 +301,7 @@
    "nom": "Chicago",
    "abbr": "CHI",
    "fiche": "11-9-0",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Thatcher Demko",
@@ -326,7 +326,7 @@
      "en": 82,
      "du": 82,
      "clubEcole": false,
-     "recrue": false,
+     "recrue": true,
      "v": 0,
      "d": 0,
      "n": 0,
@@ -344,9 +344,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 5,
-     "d": 2,
+     "d": 4,
      "n": 0,
-     "mj": 7,
+     "mj": 9,
      "formule": 62,
      "limite": 62,
      "origine": "formule"
@@ -358,7 +358,7 @@
    "nom": "Colorado",
    "abbr": "COL",
    "fiche": "9-8-3",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Alex Lyon",
@@ -384,10 +384,10 @@
      "du": 83,
      "clubEcole": false,
      "recrue": true,
-     "v": 0,
+     "v": 1,
      "d": 2,
      "n": 0,
-     "mj": 2,
+     "mj": 3,
      "formule": 55,
      "limite": 55,
      "origine": "formule"
@@ -415,7 +415,7 @@
    "nom": "Columbus",
    "abbr": "CLB",
    "fiche": "10-7-3",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Ales Stezka",
@@ -441,10 +441,10 @@
      "du": 83,
      "clubEcole": false,
      "recrue": false,
-     "v": 2,
+     "v": 3,
      "d": 1,
      "n": 2,
-     "mj": 5,
+     "mj": 6,
      "formule": 55,
      "limite": 55,
      "origine": "formule"
@@ -456,7 +456,7 @@
    "nom": "Dallas",
    "abbr": "DAL",
    "fiche": "9-10-1",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Calle Clang",
@@ -467,9 +467,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 3,
-     "d": 4,
+     "d": 5,
      "n": 0,
-     "mj": 7,
+     "mj": 8,
      "formule": 59,
      "limite": 59,
      "origine": "formule"
@@ -570,7 +570,7 @@
    "nom": "Edmonton",
    "abbr": "EDM",
    "fiche": "12-8-0",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Dennis Hildeby",
@@ -613,9 +613,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 1,
-     "d": 1,
+     "d": 3,
      "n": 0,
-     "mj": 2,
+     "mj": 4,
      "formule": 56,
      "limite": 56,
      "origine": "formule"
@@ -741,7 +741,7 @@
    "nom": "Los Angeles",
    "abbr": "LA",
    "fiche": "10-10-0",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Tristan Jarry",
@@ -768,9 +768,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 6,
-     "d": 6,
+     "d": 7,
      "n": 0,
-     "mj": 12,
+     "mj": 13,
      "formule": 58,
      "limite": 58,
      "origine": "formule"
@@ -784,9 +784,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 0,
-     "d": 0,
+     "d": 1,
      "n": 0,
-     "mj": 0,
+     "mj": 1,
      "formule": 48,
      "limite": 48,
      "origine": "formule"
@@ -798,7 +798,7 @@
    "nom": "Minnesota",
    "abbr": "MIN",
    "fiche": "9-8-3",
-   "matchs": 20,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Linus Ullmark",
@@ -808,10 +808,10 @@
      "du": 78,
      "clubEcole": false,
      "recrue": false,
-     "v": 8,
-     "d": 6,
+     "v": 9,
+     "d": 7,
      "n": 3,
-     "mj": 17,
+     "mj": 19,
      "formule": 54,
      "limite": 54,
      "origine": "formule"
@@ -912,7 +912,7 @@
    "nom": "Nashville",
    "abbr": "NSH",
    "fiche": "8-10-2",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Ilya Samsonov",
@@ -922,10 +922,10 @@
      "du": 97,
      "clubEcole": false,
      "recrue": false,
-     "v": 8,
+     "v": 9,
      "d": 9,
      "n": 1,
-     "mj": 18,
+     "mj": 19,
      "formule": 65,
      "limite": 65,
      "origine": "formule"
@@ -1140,7 +1140,7 @@
    "nom": "Philadelphie",
    "abbr": "PHI",
    "fiche": "12-8-0",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Devon Levi",
@@ -1151,9 +1151,9 @@
      "clubEcole": false,
      "recrue": false,
      "v": 7,
-     "d": 5,
+     "d": 6,
      "n": 0,
-     "mj": 12,
+     "mj": 13,
      "formule": 58,
      "limite": 58,
      "origine": "formule"
@@ -1254,7 +1254,7 @@
    "nom": "San Jose",
    "abbr": "SJ",
    "fiche": "9-9-2",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Philippe Desrosiers",
@@ -1281,9 +1281,9 @@
      "clubEcole": false,
      "recrue": true,
      "v": 0,
-     "d": 1,
+     "d": 2,
      "n": 0,
-     "mj": 1,
+     "mj": 2,
      "formule": 61,
      "limite": 61,
      "origine": "formule"
@@ -1352,7 +1352,7 @@
    "nom": "St. Louis",
    "abbr": "STL",
    "fiche": "9-8-3",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Elvis Merzlikins",
@@ -1394,10 +1394,10 @@
      "du": 91,
      "clubEcole": false,
      "recrue": false,
-     "v": 6,
+     "v": 7,
      "d": 5,
      "n": 1,
-     "mj": 12,
+     "mj": 13,
      "formule": 60,
      "limite": 60,
      "origine": "formule"
@@ -1523,7 +1523,7 @@
    "nom": "Utah",
    "abbr": "UTH",
    "fiche": "8-10-2",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Adam Gajan",
@@ -1549,10 +1549,10 @@
      "du": 98,
      "clubEcole": false,
      "recrue": false,
-     "v": 8,
+     "v": 9,
      "d": 6,
      "n": 2,
-     "mj": 16,
+     "mj": 17,
      "formule": 65,
      "limite": 65,
      "origine": "formule"
@@ -1564,7 +1564,7 @@
    "nom": "Vancouver",
    "abbr": "VAN",
    "fiche": "5-14-1",
-   "matchs": 21,
+   "matchs": 22,
    "gardiens": [
     {
      "nom": "Jan Bednar",
@@ -1590,10 +1590,10 @@
      "du": 86,
      "clubEcole": false,
      "recrue": false,
-     "v": 4,
+     "v": 5,
      "d": 11,
      "n": 0,
-     "mj": 15,
+     "mj": 16,
      "formule": 57,
      "limite": 57,
      "origine": "formule"
@@ -1719,7 +1719,7 @@
    "nom": "Winnipeg",
    "abbr": "WIN",
    "fiche": "12-5-3",
-   "matchs": 20,
+   "matchs": 21,
    "gardiens": [
     {
      "nom": "Alex Nedeljkovic",
@@ -1729,10 +1729,10 @@
      "du": 96,
      "clubEcole": false,
      "recrue": false,
-     "v": 9,
+     "v": 10,
      "d": 4,
      "n": 3,
-     "mj": 16,
+     "mj": 17,
      "formule": 65,
      "limite": 65,
      "origine": "formule"
